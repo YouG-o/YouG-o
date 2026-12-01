@@ -4,9 +4,10 @@
 
 I enjoy learning languages and other things you don't care about.
 
-- 🇫🇷 French — native
+- 🇫🇷 French — native C1
 - 🇬🇧 English — B2
-- 🇪🇸 Spanish — A2–B1
+- 🇪🇸 Spanish — B1
+- A few more at an A1 level or below: Russian and Arabic (MSA and Algerian Darija)
 
 I make tools related to language learning, among other things.
 
